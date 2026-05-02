@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Joy</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+    color: white;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+header p {
+    opacity: 0.7;
+}
+
+/* BOTÓN */
+button {
+    margin-top: 15px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    background:#1DB954;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background:#1AA34A;
+}
+
+/* CONTENEDOR */
+.container {
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* TARJETAS */
+.song {
+    background: rgba(212, 31, 31, 0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 15px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.song:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.12);
+}
+
+/* IMAGEN */
+.cover {
+    width: 80%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* TITULO */
+.song h3 {
+    margin: 10px 0 5px 0;
+}
+
+/* TEXTO OCULTO */
+.note {
+    display: none;
+    margin-top: 10px;
+    opacity: 0.85;
+    line-height: 1.5;
+}
+
+/* cuando se abre */
+.note.show {
+    display: block;
+    animation: fade 0.4s ease-in-out;
+}
+
+/* animación */
+@keyframes fade {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>My Joy 💙</h1>
+    <p>Una playlist es solo música… hasta que alguien decide explicarla.
+       Por eso en esta playlist vas a encontras canciones que me recuerdan a momentos que viví contigo, o canciones que explican lo que mis palabras no pueden, tambien es una forma de agradecer el hecho de haber encontrado a alguien como tu, Joy, esta playlist es para ti, solo para ti.
+       Te amo. 
+    </p>
+
+    <button onclick="window.open('https://open.spotify.com/playlist/1LZvTtGsF5ww96OIpfkG2G?si=riorQg55SaG9ul4SdrUuTQ')">
+        Abrir playlist 🎧
+    </button>
+</header>
+
+<div class="container">
+
+    <!-- CANCION 1 -->
+    <div class="song" onclick="toggle(this)">
+        <img src="img/firstsong.jpg"  class="cover">
+        <h3>🎵 Entregate - Luis Miguel </h3>
+        <div class="note"> Nunca olvidaré esa noche donde ambos entregamos nuestros cuerpos, que se derritieron debajo de esa luz azul, que hacia tu piel hipnotizante.   </div>
+    </div>
+
+    <!-- CANCION 2 -->
+    <div class="song" onclick="toggle(this)">
+        <img src="img/secondsong.jpg" class="cover">
+        <h3>🎵 Come Around and Love Me - Jalen Ngonda</h3>
+        <div class="note">
+            Un 12 de febrero llegué frustado a mi casa mientras escuchaba esa cancion en mi mente, pensando: come around and love me, Joy, come around and love me. </div>
+    </div>
+
+    <!-- CANCION 3 -->
+    <div class="song" onclick="toggle(this)">
+        <img src="img/thirdsong.JPEG" class="cover">
+        <h3>🎵 Can't Take My Eyes off You - Lauryn Hill</h3>
+        <div class="note">Jamas olvidaré lo que pensé esa noche, cuando saliste de casa, caminando como si el mundo te perteneciera, y Lauryn Hill supo expresarlo en esta cancion: "You're just to good to be tru, can't take my eyes off of you..."       </div>
+    </div>
+
+    
+    <!-- CANCION 4-->
+    <div class="song" onclick="toggle(this)">
+        <video class="cover" controls>
+    <source src="img/video1.mp4" type="video/mp4">
+</video>
+        <h3>🎵 La Flaca - Jarabe de Palo</h3>
+        <div class="note">
+         Ese dia no pude sacar esa cancion de mi cabeza, tus ojos, tus labios. Me besaste y sentpi que podía comerme el mundo. Aun lo siento cada que me besas.
+
+        </div>
+    </div>
+        <!-- CANCION  5-->
+    <div class="song" onclick="toggle(this)">
+        <img src="img/5thsong.JPEG" class="cover">
+        <h3>🎵 Sparkle in Your Eyes - Jensine Benitez </h3>
+        <div class="note">
+            No tengo palabras para describir lo que siento al ver ese brillo en tus ojos, esta cancion lo dice por mi, tal vez por eso ando tonto, como si estuviera hipnotizado...
+        </div>
+    </div>
+        <!-- CANCION 6 -->
+    <div class="song" onclick="toggle(this)">
+        <img src="img/6thsong.jpg" class="cover">
+        <h3>🎵 If I should Die Tonight - Marvin Gaye</h3>
+        <div class="note"> Solo Marvin Gaye pudo expresar esa sensacion de intenso de amor: Joy si muriera esta noche, me iría tranquilo porque te conocí.
+        </div>
+    </div>
+        <!-- CANCION 7 -->
+    <div class="song" onclick="toggle(this)">
+        <img src="img/7thsong.JPEG" class="cover">
+        <h3>🎵 Dime - Godwana</h3>
+        <div class="note">
+            Lo que empezó como un beso, para mi se convertió en el momento mas confuso de ambos, no sabía que querías, no eras clara, y aun asi no pude evitar querer estar contigo.
+        </div>
+    </div>
+        <!-- CANCION 8 -->
+    <div class="song" onclick="toggle(this)">
+        <img src="img/8thsong.jpg" class="cover">
+        <h3>🎵Amame - El Gran Combo de Puerto Rico</h3>
+        <div class="note">
+            Cancion que quiero bailar contigo toda la noche, mientras tu cuerpo y el mio eliminan todo espacio entre ellos, para besarnos, invadirnos. Amarnos.
+        </div>
+    </div>
+        <!-- CANCION 9 -->
+    <div class="song" onclick="toggle(this)">
+        <img src="img/9thsong.JPEG" class="cover">
+        <h3>🎵 Idilio - Willie Colon</h3>
+        <div class="note">
+            Todo empezó bailando… y aún siento que no hemos terminado esa canción.
+    </div>
+       <!-- CANCION 10 -->
+    <div class="song" onclick="toggle(this)">
+        <img src="img/finalsong.JPEG" class="cover">
+        <h3>🎵 Te Invito - Herencia de Timbiqui</h3>
+        <div class="note">
+            Con esta canción acabamos esta playlist... Tu me la dedicaste, y aquella vez que la escuché lloré. No tengo palabras para describir lo que esta cancion me hizo sentir aquella vez, y aun lo hace cada que lo escucho. Joy, te la devuelvo. Y que esta canción se haga tan nuestra y tan intima. 
+    </div>
+
+</div>
+
+<script>
+function toggle(elemento) {
+    let note = elemento.querySelector(".note");
+
+    if (note.classList.contains("show")) {
+        note.classList.remove("show");
+    } else {
+        note.classList.add("show");
+    }
+}
+</script>
+
+</body>
+</html>
